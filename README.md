@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I’m Keegan 👋
 
-<!--
-**kaellis2525/kaellis2525** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an engineer with a background in civil design who’s learning to build things in code as well as concrete. I like figuring out how systems work and making messy problems simpler.
 
-Here are some ideas to get you started:
+### What I’m working on
+- Python projects for automation and data analysis  
+- Learning more about AI tools and data visualization  
+- Exploring web development and SEO projects  
+- Building a portfolio that connects real-world engineering and data  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages & Tools
+Python • Pandas • NumPy • Matplotlib • HTML • CSS • JavaScript • ChatGPT API  
+
+### What I value
+Curiosity, clarity, and collaboration. I love learning something new and seeing it click.
+
+### Let’s connect
+[LinkedIn](https://linkedin.com) • [Email](mailto:kaellis25@me.com)
