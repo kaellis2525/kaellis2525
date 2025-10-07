@@ -1,6 +1,6 @@
 # Hi, I’m Keegan 👋
 
-I’m an engineer with a background in civil design who’s learning to build things in code as well as concrete. I like figuring out how systems work and making messy problems simpler.
+I’m an engineer with a civil design background who’s exploring the world of software, data, and AI. I’m curious by nature and love turning what I learn into something useful or interesting. I love solving complex problems and finding creative, efficient ways to make systems work better.
 
 ### What I’m working on
 - Python projects for automation and data analysis  
