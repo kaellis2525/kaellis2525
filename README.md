@@ -15,4 +15,4 @@ Python • Pandas • NumPy • Matplotlib • HTML • CSS • JavaScript • C
 Curiosity, clarity, and collaboration. I love learning something new and seeing it click.
 
 ### Let’s connect
-[LinkedIn](https://linkedin.com) • [Email](mailto:kaellis25@me.com)
+[LinkedIn](https://www.linkedin.com/in/keegan-ellis-b87150225/) • [Email](mailto:kaellis25@me.com)
